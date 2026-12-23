@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* ── Global mobile resets ─────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  @apply bg-slate-50 text-slate-800; /* Màu nền xám nhạt cho toàn web */
+}
+
+/* Pattern nền chấm bi cho Hero Section (Từ thiết kế mới) */
+.bg-dots-pattern {
+  background-color: #ffffff;
+  background-image: radial-gradient(rgba(148, 163, 184, 0.25) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* Tap targets tối thiểu 44px trên mobile */
+@media (max-width: 640px) {
+  button, a, [role="button"] {
+    min-height: 40px;
+    touch-action: manipulation;
+  }
+}
+
+/* Tối ưu image scaling */
+img { max-width: 100%; height: auto; }
+
+/* Scrollbar đẹp hơn - Tông xanh nhạt */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #3b82f6; }
+
+/* Animation cho menu dropdown của Header */
+@keyframes slideDown { 
+  from { opacity: 0; transform: translateY(-8px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
