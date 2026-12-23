@@ -52,7 +52,7 @@ Thực hiện các bước sau để chạy dự án tại môi trường Local:
 
 ```bash
 git clone https://github.com/lhTuong/SmartExam.git
-cd quiz-ai-backend
+cd SmartExam
 ```
 
 **Bước 2: Cấu hình biến môi trường (.env)**
